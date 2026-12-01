@@ -338,7 +338,7 @@ a:link {
 }
 
 .card:hover {
-    translate: -6px;
+    translate: 4px 4px;
 }
 
 .glitch-logo {
