@@ -115,7 +115,7 @@ ul.navbar-list li a:active {
     box-shadow: 0 0 0 #000000;
 }
 
-.future, .future-2, .future-3, .future-4, .future-5 {
+.future, .future-2, .future-3, .future-4, .future-5, .future-6 {
     font-family: "Cascadia Code", monospace;
     font-size: 1.5rem;
     color: #000;
@@ -152,6 +152,10 @@ ul.navbar-list li a:active {
     transition: all 0.3s ease;
     font-size: 16px;
     padding: 12px 0px;
+}
+
+.future-6 {
+    width: 300px;
 }
 
 .subtext-future {
