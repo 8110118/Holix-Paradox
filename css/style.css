@@ -198,7 +198,7 @@ ul.navbar-list li a:active {
     border: 3px solid #000000;
     box-shadow: 12px 12px 0 #000000;
     overflow: hidden;
-    transition: all 0.3s ease;
+    transition: transform 0.3s ease;
     background-image: linear-gradient(to right, rgba(0, 0, 0, 0.05) 1px, transparent 1px),
     linear-gradient(to bottom, rgba(0, 0, 0, 0.05) 3px, transparent 1px);
     background-size: 0.5em 0.5em;
@@ -342,7 +342,7 @@ a:link {
 }
 
 .card:hover {
-    translate: 4px 4gipx;
+    transform: scale(1.05);
 }
 
 .glitch-logo {
