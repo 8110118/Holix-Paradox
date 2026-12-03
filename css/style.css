@@ -86,6 +86,12 @@ ul.navbar-list {
     padding: 0;
     display: flex;
     flex-direction: row;
+    border: 8px solid #f5f5f5;
+    transition: all 0.3s ease;
+}
+
+ul.navbar-list:hover {
+    scale: 1.2;
 }
 
 ul.navbar-list li a {
@@ -95,16 +101,15 @@ ul.navbar-list li a {
     font-family: "Cascadia Code", monospace;
     font-size: 0.9rem;
     color: #f5f5f0;
-    background-color: #3F5D67;
+    background-color: #000;
     border: 3px solid #000;
-    box-shadow: 4px 4px 0 #000000;
-    transition: all 0.2s ease;
+    transition: all 0.3s ease;
     cursor: pointer;
 }
 
 ul.navbar-list li a:hover {
-    translate: 1.5px 1.5px;
-    box-shadow: 1.5px 1.5px 0 #000000;
+    scale: 1.2;
+    box-shadow: 3px 3px 0 #000;
     background-color: #000;
     color: #f5f5f0;
     border: 3px solid #000;
@@ -126,7 +131,7 @@ ul.navbar-list li a:active {
     background: linear-gradient(to right, rgba(0, 0, 0, 0.05) 1px, transparent 1px) 0% 0% / 0.5em 0.5em, linear-gradient(rgba(0, 0, 0, 0.05) 3px, transparent 1px) #f5f5f0;;
 }
 .future {
-    width: 700px;
+    width: 520px;
 }
 
 .future-2 {
@@ -147,7 +152,7 @@ ul.navbar-list li a:active {
 .future-5 {
     width: 150px;
     margin-top: 0px;
-    background-color: #3F5D67;
+    background-color: #000000;
     color: #f5f5f0;
     transition: all 0.3s ease;
     font-size: 16px;
@@ -194,7 +199,7 @@ ul.navbar-list li a:active {
     width: 475px;
     height: 280px;
     margin: 32px auto;
-    background: #3F5D67;
+    background: #000000;
     border: 3px solid #000000;
     box-shadow: 12px 12px 0 #000000;
     overflow: hidden;
@@ -257,11 +262,11 @@ ul.navbar-list li a:active {
 }
 
 .genre {
-    color: #6c97a5;
+    color: #808080;
 }
 
 .subtext {
-    color: #85a9b6;
+    color: #808080;
     font-size: 14px;
     font-weight: 400;
 }
@@ -317,13 +322,14 @@ ul.navbar-list li a:active {
 
 .card > .content > .text-button-card > .button {
     padding: 8px 12px;
-    border: 3px solid #000000;
-    box-shadow: 3px 3px 0 #000000;
+    border: 3px solid #f5f5f5;
+    box-shadow: 3px 3px 0 #f5f5f5;
     font-weight: 750;
-    background: linear-gradient(to right, rgba(0, 0, 0, 0.05) 1px, transparent 1px) 0% 0% / 0.5em 0.5em, linear-gradient(rgba(0, 0, 0, 0.05) 3px, transparent 1px) #f5f5f0;
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.05) 1px, transparent 1px) 0% 0% / 0.5em 0.5em, linear-gradient(rgba(0, 0, 0, 0.05) 3px, transparent 1px) #000;
     transition: all 0.3s ease;
     cursor: pointer;
     margin-top: 12px;
+    color: #f5f5f5;
 }
 
 .button:active {
@@ -332,9 +338,11 @@ ul.navbar-list li a:active {
 }
 
 .card > .content > .text-button-card > .button:hover {
-    background: #000000;
-    color: #f5f5f0;
-    font-weight: 600;
+    background: #f5f5f5;
+    color: #000;
+    font-weight: 900;
+    box-shadow: 6px 6px 0 #f5f5f5;
+    translate: -3px -3px;
 }
 
 a:link {
@@ -598,7 +606,7 @@ a > .psv {
 .input__button__shadow {
     cursor: pointer;
     border: 3px solid #000;
-    background: #3F5D67;
+    background: #000;
     transition: all 400ms cubic-bezier(0.23, 1, 0.32, 1);
     display: flex;
     justify-content: center;
@@ -657,7 +665,7 @@ a > .psv {
     font-family: Cascadia code;
     top: -15px;
     left: 20px;
-    background: #3F5D67;
+    background: #000;
     color: #f5f5f0;
     font-weight: bold;
     padding: 5px 10px;
