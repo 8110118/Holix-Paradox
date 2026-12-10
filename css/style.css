@@ -120,7 +120,7 @@ ul.navbar-list li a:active {
     box-shadow: 0 0 0 #000000;
 }
 
-.future, .future-2, .future-3, .future-4, .future-5, .future-6 {
+.future, .future-2, .future-3, .future-4, .future-5, .future-6, .future-7 {
     font-family: "Cascadia Code", monospace;
     font-size: 1.5rem;
     color: #000;
@@ -141,7 +141,7 @@ ul.navbar-list li a:active {
 
 .future-3 {
     width: 680px;
-    margin-top: 64px;
+    margin-top: 16px;
 }
 
 .future-4 {
@@ -160,6 +160,10 @@ ul.navbar-list li a:active {
 }
 
 .future-6 {
+    width: 300px;
+}
+
+.future-7 {
     width: 300px;
 }
 
@@ -566,6 +570,14 @@ a > .psv {
     scale: 1.2;
 }
 
+.game-showcase {
+    text-align: center;
+}
+
+.future-7 {
+    margin-top: 0px;
+}
+
 .input__container {
     position: relative;
     background: #f5f5f0;
@@ -621,7 +633,6 @@ a > .psv {
 }
 
 .input__button__shadow:hover {
-    background: #3F5D67;
     transform: translateZ(10px) translateX(-5px) translateY(-5px);
     box-shadow: 5px 5px 0 0 #000;
 }
@@ -661,7 +672,7 @@ a > .psv {
 }
 
 .input__container::before {
-    content: "SEARCH";
+    content: "Relax? Chill out";
     position: absolute;
     font-family: Cascadia code;
     top: -15px;
@@ -687,6 +698,10 @@ a > .psv {
 
 .studio-name {
     font-family: Cascadia Code;
+}
+
+ol {
+    padding-left: 40px;
 }
 
 @media (max-width: 1080px) {
